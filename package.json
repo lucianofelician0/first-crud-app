@@ -1,0 +1,22 @@
+{
+  "name": "crud-app",
+  "version": "1.0.0",
+  "description": "crud app creation",
+  "keywords": [
+    "crud",
+    "app"
+  ],
+  "license": "ISC",
+  "author": "Luciano Feliciano",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  }
+}
